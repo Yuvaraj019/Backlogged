@@ -10,6 +10,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const paginationContainer = document.getElementById("paginationContainer");
 
 const defaultGames = [
+      {
+    "title": "Amnesia: The Dark Descent",
+    "image": "https://cdn2.steamgriddb.com/grid/efa57a13caff2c0bef9bb12e2e734d31.png",
+    "rating": 7.2,
+    "playtime":"08h 25m" 
+  },
     {
     "title": "Call of Duty: Modern Warfare 4",
     "image": "https://cdn2.steamgriddb.com/grid/287f9b0ee45a7e61275206688ebc6544.jpg",
