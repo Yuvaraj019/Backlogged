@@ -11,6 +11,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const defaultGames = [
       {
+    "title": "Watch Dogs 2",
+    "image": "https://cdn2.steamgriddb.com/grid/659d6880990e3894803d8b8c131c8789.png",
+    "rating": 8.0,
+    "playtime":"29h 45m" 
+  },
+  {
     "title": "Amnesia: The Dark Descent",
     "image": "https://cdn2.steamgriddb.com/grid/efa57a13caff2c0bef9bb12e2e734d31.png",
     "rating": 7.2,
