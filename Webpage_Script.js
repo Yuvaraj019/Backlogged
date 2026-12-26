@@ -599,12 +599,6 @@ const defaultGames = [
     "playtime": null
   },
   {
-    "title": "Watch Dogs 2",
-    "image": "https://cdn2.steamgriddb.com/grid/c89723a453df9b658bda9530b3b8f2f0.png",
-    "rating": null,
-    "playtime": null
-  },
-  {
     "title": "WUCHANG: Fallen Feathers",
     "image": "https://cdn2.steamgriddb.com/grid/2a1d2b03eef0986c480474465d2d1627.png",
     "rating": 9.7,
