@@ -10,6 +10,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const paginationContainer = document.getElementById("paginationContainer");
 
 const defaultGames = [
+        {
+    "title": "Mortal Shell II",
+    "image": "https://cdn2.steamgriddb.com/grid/24b0529de532f6ca1ff705c50022bf55.png",
+    "rating": 9.2,
+    "playtime":"44h 15m" 
+  },
       {
     "title": "Watch Dogs 2",
     "image": "https://cdn2.steamgriddb.com/grid/659d6880990e3894803d8b8c131c8789.png",
